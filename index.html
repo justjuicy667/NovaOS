@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080b0d"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="NOVA">
+<meta name="description" content="NOVA — a premium mobile-first software creation command centre.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/nova-192.png"><link rel="stylesheet" href="styles.css">
+<title>NOVA — Command Centre</title>
+</head>
+<body>
+<div class="ambient a"></div><div class="ambient b"></div>
+<header class="topbar">
+ <button class="brand" data-page="home"><span class="brandmark">N</span><span><b data-brand>NOVA</b><small>DEVELOPMENT OS</small></span></button>
+ <div class="topright"><span class="online"><i></i> LOCAL WORKSPACE</span><button class="avatar" data-page="settings">J</button></div>
+</header>
+<main id="app">
+<section class="page active" id="page-home">
+ <div class="hero"><div class="eyebrow">YOUR PERSONAL SOFTWARE WORKSTATION</div><h1>Build beyond<br><em>the ordinary.</em></h1><p>One command centre to shape ideas into software, protect your projects and take products live.</p>
+ <div class="actions"><button class="primary" data-page="studio">Launch Studio <span>↗</span></button><button class="ghost" data-page="projects">Your projects</button></div>
+ <div class="landscape"><div class="land-grid"></div><div class="peak p1"></div><div class="peak p2"></div><div class="glowline"></div><div class="land-label"><span>01 / CREATE</span><span>IDEAS INTO REALITY</span></div></div></div>
+ <div class="section-head"><div><label>WORKSPACE</label><h2>Command deck</h2></div><span class="tiny">01 — 04</span></div>
+ <div class="tiles">
+  <button class="tile featured" data-page="studio"><span class="tile-icon">⌘</span><small>BUILD</small><b>Development<br>Studio</b><span class="tile-foot">Editor, snippets, build notes ↗</span></button>
+  <button class="tile" data-page="projects"><span class="tile-icon">▦</span><small>MANAGE</small><b>Projects</b><span class="tile-foot">Your product workspace ↗</span></button>
+  <button class="tile" data-page="security"><span class="tile-icon">◈</span><small>PROTECT</small><b>Security</b><span class="tile-foot">Readiness and safeguards ↗</span></button>
+  <button class="tile" data-page="publish"><span class="tile-icon">⌁</span><small>SHIP</small><b>Publishing</b><span class="tile-foot">Release checklist ↗</span></button>
+ </div>
+ <div class="section-head"><div><label>LIVE OVERVIEW</label><h2>Workspace health</h2></div><span class="pill"><i></i> SHELL READY</span></div>
+ <div class="panel health">
+  <div class="health-row"><span>◉ &nbsp; NOVA interface</span><b class="good">READY</b></div>
+  <div class="health-row"><span>◇ &nbsp; Local project storage</span><b class="good">READY</b></div>
+  <div class="health-row"><span>⬡ &nbsp; AI coding provider</span><b class="amber">NOT CONNECTED</b></div>
+  <div class="health-row"><span>⛨ &nbsp; Server-side firewall</span><b class="amber">NOT CONFIGURED</b></div>
+  <p class="muted-note">Your workspace and saved drafts work in this browser. Cloud AI, live deployment and network protection require connected services and a secured backend.</p>
+ </div>
+ <div class="section-head"><div><label>YOUR WORK</label><h2>Recent projects</h2></div><button class="linkbtn" data-page="projects">View all →</button></div>
+ <div id="home-projects" class="recent-list"></div>
+</section>
+
+<section class="page" id="page-studio">
+ <div class="page-intro"><label>BUILD / 01</label><h1>Development<br><em>Studio.</em></h1><p>A mobile-friendly workspace for planning, drafting and organizing your code.</p></div>
+ <div class="panel">
+  <div class="panel-head"><div><label>CODE SCRATCHPAD</label><h2>Quick editor</h2></div><span class="pill">LOCAL</span></div>
+  <label class="field-label" for="language">LANGUAGE</label><select id="language"><option>JavaScript</option><option>HTML</option><option>CSS</option><option>Python</option><option>SQL</option></select>
+  <textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off">// Welcome to NOVA Studio
+function buildSomethingGreat() {
+  return "Your next idea starts here.";
+}
+
+console.log(buildSomethingGreat());</textarea>
+  <div class="editor-actions"><button class="primary small" id="save-snippet">Save snippet</button><button class="ghost small" id="copy-code">Copy code</button></div>
+  <p class="muted-note">This is a local scratchpad, not a production compiler. Connect a sandboxed build service for execution and previews.</p>
+ </div>
+ <div class="section-head"><div><label>DEVELOPER TOOLKIT</label><h2>Build workflow</h2></div></div>
+ <div class="tool-list">
+  <div class="tool"><span>01</span><div><b>Plan the feature</b><small>Define the user story and acceptance criteria.</small></div></div>
+  <div class="tool"><span>02</span><div><b>Build frontend and backend</b><small>Keep UI, API, data and auth boundaries clear.</small></div></div>
+  <div class="tool"><span>03</span><div><b>Test before shipping</b><small>Run unit, integration and security checks.</small></div></div>
+  <div class="tool"><span>04</span><div><b>Review and release</b><small>Version, document and deploy deliberately.</small></div></div>
+ </div>
+ <div class="panel"><div class="panel-head"><div><label>SAVED SNIPPETS</label><h2>Your library</h2></div></div><div id="snippets" class="empty">No saved snippets yet. Save code from the editor to build your library.</div></div>
+</section>
+
+<section class="page" id="page-projects">
+ <div class="page-intro"><label>WORKSPACE / 02</label><h1>Project<br><em>vault.</em></h1><p>Keep your app ideas, build notes and next steps organized.</p></div>
+ <div class="panel create-panel"><label>NEW PROJECT</label><div class="create-row"><input id="project-name" placeholder="Project name" maxlength="48"><button class="primary small" id="add-project">Create</button></div><textarea id="project-desc" class="desc-input" placeholder="What are you building? (optional)" rows="2"></textarea></div>
+ <div class="section-head"><div><label>YOUR PORTFOLIO</label><h2>All projects</h2></div><span class="tiny" id="project-count">0 PROJECTS</span></div>
+ <div id="project-list" class="project-list"></div>
+</section>
+
+<section class="page" id="page-security">
+ <div class="page-intro"><label>PROTECTION / 03</label><h1>Security<br><em>centre.</em></h1><p>Security planning and release hygiene for your software projects.</p></div>
+ <div class="security-banner"><span class="shield">⛨</span><div><b>Security posture: not assessed</b><small>This dashboard is a checklist, not a live firewall or antivirus.</small></div></div>
+ <div class="section-head"><div><label>BASELINE CONTROLS</label><h2>Security checklist</h2></div><span class="tiny" id="security-progress">0 / 7</span></div>
+ <div class="panel checklist" id="security-list"></div>
+ <div class="panel warning"><b>Production security boundary</b><p>Real firewall rules, intrusion detection, malware scanning, secrets storage, encrypted backups and server hardening must run on the hosting infrastructure. A phone web app cannot secure your device or server by itself.</p></div>
+</section>
+
+<section class="page" id="page-publish">
+ <div class="page-intro"><label>RELEASE / 04</label><h1>Ship with<br><em>confidence.</em></h1><p>Prepare a release and keep deployment steps visible.</p></div>
+ <div class="panel"><div class="panel-head"><div><label>RELEASE READINESS</label><h2>Pre-flight checks</h2></div><span class="pill">MANUAL</span></div><div id="release-list" class="checklist"></div></div>
+ <div class="panel deploy-panel"><label>DEPLOYMENT CONNECTIONS</label><h2>Bring your tools together.</h2><p>Connect a Git provider and hosting service to enable real builds and deployments.</p><div class="provider"><b>GitHub</b><span>Repository connection</span><a href="https://github.com/new" target="_blank" rel="noopener">Open GitHub ↗</a></div><div class="provider"><b>Hosting provider</b><span>Static site / backend hosting</span><span class="amber">Not connected</span></div></div>
+ </section>
+
+<section class="page" id="page-settings">
+ <div class="page-intro"><label>SYSTEM / 05</label><h1>System<br><em>settings.</em></h1><p>Personalize the shell and manage your local workspace data.</p></div>
+ <div class="panel"><label>BRAND IDENTITY</label><h2>Change the name anytime.</h2><p class="muted-note">NOVA is the working name. You can rename the interface later without changing the project structure.</p><label class="field-label" for="brand-input">DISPLAY NAME</label><input id="brand-input" maxlength="24" placeholder="NOVA"><button id="save-brand" class="primary small full">Save brand name</button><p class="muted-note">This changes the visible name in this browser. A production rebrand also needs app metadata, icons, domains and store listings updated.</p></div>
+ <div class="panel"><label>LOCAL DATA</label><h2>Workspace backup</h2><p class="muted-note">Export your project list, snippets and checklist progress as a JSON backup.</p><button id="export-data" class="ghost full">Export workspace backup ↓</button><button id="reset-data" class="danger full">Reset local workspace</button></div>
+ <div class="panel"><label>ABOUT THIS BUILD</label><div class="about-row"><span>Platform</span><b>Installable web app</b></div><div class="about-row"><span>Build</span><b>V2 / Mobile-first</b></div><div class="about-row"><span>Offline</span><b>App shell + local data</b></div></div>
+</section>
+</main>
+<nav class="bottom-nav"><button class="nav active" data-page="home"><span>⌂</span>Home</button><button class="nav" data-page="studio"><span>⌘</span>Studio</button><button class="nav" data-page="projects"><span>▦</span>Projects</button><button class="nav" data-page="security"><span>◈</span>Secure</button><button class="nav" data-page="settings"><span>⚙</span>More</button></nav>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body></html>
