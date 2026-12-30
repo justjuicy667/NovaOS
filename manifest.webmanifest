@@ -1,0 +1,23 @@
+{
+  "name": "NOVA Unified Command",
+  "short_name": "NOVA",
+  "description": "A premium command deck for business and app creation.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#07100f",
+  "theme_color": "#07100f",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "icons/nova-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/nova-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
