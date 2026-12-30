@@ -1,0 +1,14 @@
+name = "nova-instagram-connector"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+APP_ORIGIN = "https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/"
+IG_REDIRECT_URI = "https://YOUR-WORKER.workers.dev/oauth/callback"
+
+[[kv_namespaces]]
+binding = "IG_KV"
+id = "REPLACE_WITH_KV_NAMESPACE_ID"
+
+[triggers]
+crons = ["*/5 * * * *"]
