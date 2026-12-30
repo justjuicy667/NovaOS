@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#080b0c">
+  <meta name="description" content="NOVA — a premium command deck for business, product development and digital ventures.">
+  <title>NOVA — Venture Command</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/nova-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+<div class="app-shell">
+  <aside class="rail">
+    <a class="brand" href="#" aria-label="NOVA home"><span class="brand-mark">N</span><span class="brand-name">NOVA<span class="brand-dot">.</span></span></a>
+    <div class="rail-label">COMMAND</div>
+    <nav id="nav" class="nav">
+      <button class="nav-item active" data-view="overview"><span class="nav-icon">◈</span><span>Overview</span><kbd>01</kbd></button>
+      <button class="nav-item" data-view="business"><span class="nav-icon">⌁</span><span>Business HQ</span><kbd>02</kbd></button>
+      <button class="nav-item" data-view="studio"><span class="nav-icon">⌘</span><span>App Studio</span><kbd>03</kbd></button>
+      <button class="nav-item" data-view="projects"><span class="nav-icon">▦</span><span>Projects</span><kbd>04</kbd></button>
+      <button class="nav-item" data-view="social"><span class="nav-icon">◎</span><span>Social HQ</span><kbd>05</kbd></button>
+      <button class="nav-item" data-view="launch"><span class="nav-icon">↗</span><span>Launchpad</span><kbd>05</kbd></button>
+      <button class="nav-item" data-view="security"><span class="nav-icon">⬡</span><span>Security</span><kbd>06</kbd></button>
+      <button class="nav-item" data-view="toolkit"><span class="nav-icon">✣</span><span>Toolbox</span><kbd>07</kbd></button>
+    </nav>
+    <div class="rail-spacer"></div>
+    <div class="rail-status"><i></i><span>LOCAL WORKSPACE</span></div>
+    <button class="nav-item settings-link" data-view="settings"><span class="nav-icon">⚙</span><span>Settings</span></button>
+    <div class="profile"><div class="avatar">JW</div><div><b>COMMANDER</b><small>Founder workspace</small></div><span class="profile-more">•••</span></div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div class="crumb"><span>WORKSPACE</span><b>/</b><strong id="crumb-current">OVERVIEW</strong></div>
+      <div class="top-actions"><div class="live-pill"><i></i> SYSTEM NOMINAL</div><button class="icon-btn" id="search-open" title="Search (⌘K)">⌕</button><button class="icon-btn" id="export-btn" title="Export workspace">⇩</button><button class="mobile-menu" id="mobile-menu">☰</button></div>
+    </header>
+    <section class="view active" id="view-overview">
+      <div class="hero-row">
+        <div><div class="eyebrow"><span class="eyebrow-line"></span> YOUR VENTURE OPERATING SYSTEM</div><h1>Build something<br><em>extraordinary.</em></h1><p class="hero-copy">One command deck for the ideas, systems and ventures you're bringing to life.</p><div class="hero-actions"><button class="primary-btn" data-goto="studio">＋ CREATE IN STUDIO</button><button class="ghost-btn" data-goto="projects">EXPLORE PROJECTS <span>↗</span></button></div></div>
+        <div class="hero-orbit" aria-label="Decorative 3D NOVA core"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div><div class="core"><span>N</span><i></i></div><div class="orbit-caption">NOVA CORE <small>V.03 / ONLINE</small></div></div>
+      </div>
+      <div class="section-head"><div><div class="eyebrow">LIVE INTELLIGENCE</div><h2>Command overview</h2></div><div class="date-chip" id="today-date">MON / 29 DEC</div></div>
+      <div class="metric-grid">
+        <article class="metric-card tilt-card"><div class="metric-top"><span>ACTIVE VENTURES</span><span class="metric-glyph">◈</span></div><strong id="metric-projects">03</strong><div class="metric-foot"><span class="green-text">●</span> Projects in motion</div><div class="metric-bar"><i style="width:68%"></i></div></article>
+        <article class="metric-card tilt-card"><div class="metric-top"><span>BUILD MOMENTUM</span><span class="metric-glyph">↗</span></div><strong>86<span class="unit">%</span></strong><div class="metric-foot">Weekly execution index</div><div class="metric-bar"><i style="width:86%"></i></div></article>
+        <article class="metric-card tilt-card"><div class="metric-top"><span>OPEN ACTIONS</span><span class="metric-glyph">⌁</span></div><strong id="metric-tasks">04</strong><div class="metric-foot">Across your workspace</div><div class="metric-bar"><i style="width:42%"></i></div></article>
+        <article class="metric-card tilt-card"><div class="metric-top"><span>SECURITY POSTURE</span><span class="metric-glyph">⬡</span></div><strong>GOOD</strong><div class="metric-foot">Local baseline checklist</div><div class="metric-bar"><i style="width:78%"></i></div></article>
+      </div>
+      <div class="dashboard-grid">
+        <section class="panel focus-panel"><div class="panel-head"><div><div class="eyebrow">PRIORITY QUEUE</div><h3>Mission control</h3></div><button class="text-btn" data-goto="business">VIEW ALL ↗</button></div><div id="task-list" class="task-list"></div><form id="task-form" class="quick-add"><span>＋</span><input id="task-input" maxlength="90" placeholder="Add a priority or next action..." aria-label="New action"><button type="submit">ADD</button></form></section>
+        <section class="panel pipeline-panel"><div class="panel-head"><div><div class="eyebrow">VENTURE PIPELINE</div><h3>Build trajectory</h3></div><span class="panel-tag">LIVE LOCAL DATA</span></div><div class="pipeline"><div class="pipe-stage"><span class="pipe-number">01</span><div><b>IDEATION</b><small>Shape the opportunity</small></div><i class="pipe-dot"></i></div><div class="pipe-stage"><span class="pipe-number">02</span><div><b>PROTOTYPE</b><small>Validate the experience</small></div><i class="pipe-dot"></i></div><div class="pipe-stage"><span class="pipe-number">03</span><div><b>DEVELOPMENT</b><small>Build the core system</small></div><i class="pipe-dot"></i></div><div class="pipe-stage"><span class="pipe-number">04</span><div><b>DEPLOYMENT</b><small>Ship, learn, improve</small></div><i class="pipe-dot"></i></div></div></section>
+      </div>
+      <div class="section-head lower-head"><div><div class="eyebrow">QUICK ACCESS</div><h2>Your workbench</h2></div></div>
+      <div class="access-grid">
+        <button class="access-card" data-goto="studio"><span class="access-icon">⌘</span><b>App Studio</b><small>Code, prototype, iterate</small><span class="access-arrow">↗</span></button>
+        <button class="access-card" data-goto="projects"><span class="access-icon">▦</span><b>Project vault</b><small>Organize your ventures</small><span class="access-arrow">↗</span></button>
+        <button class="access-card" data-goto="launch"><span class="access-icon">⇧</span><b>Launchpad</b><small>Prepare your next release</small><span class="access-arrow">↗</span></button>
+        <button class="access-card" data-goto="toolkit"><span class="access-icon">✣</span><b>Founder toolbox</b><small>Utilities and resources</small><span class="access-arrow">↗</span></button>
+      </div>
+      <footer class="footer-line"><span>NOVA / VENTURE COMMAND</span><span>DESIGNED FOR MOMENTUM <b>◆</b></span></footer>
+    </section>
+
+    <section class="view" id="view-business">
+      <div class="page-heading"><div class="eyebrow">OPERATIONS / STRATEGY / EXECUTION</div><h1>Business <em>HQ.</em></h1><p>Keep the moving parts visible. Turn priorities into progress.</p></div>
+      <div class="business-grid"><section class="panel"><div class="panel-head"><div><div class="eyebrow">OPERATING RHYTHM</div><h3>Today's priorities</h3></div><span class="panel-tag">YOUR LIST</span></div><div id="business-task-list" class="task-list"></div><form id="business-task-form" class="quick-add"><span>＋</span><input id="business-task-input" maxlength="90" placeholder="Add a business action..."><button>ADD</button></form></section>
+      <section class="panel"><div class="panel-head"><div><div class="eyebrow">VENTURE SNAPSHOT</div><h3>Portfolio mix</h3></div></div><div class="portfolio-ring"><div class="ring"><div><b>03</b><small>VENTURES</small></div></div><div class="ring-legend"><p><i class="dot-green"></i> Product development <b>01</b></p><p><i class="dot-blue"></i> Digital services <b>01</b></p><p><i class="dot-amber"></i> Concepts & R&D <b>01</b></p></div></div><div class="subtle-note">Sample portfolio categories — customize projects in the Project Vault.</div></section></div>
+      <div class="section-head lower-head"><div><div class="eyebrow">OPERATING PRINCIPLES</div><h2>Founder dashboard</h2></div></div><div class="principle-grid"><article class="principle"><span>01 / FOCUS</span><h3>One priority at a time.</h3><p>Protect your attention. Define the next meaningful action and move it forward.</p></article><article class="principle"><span>02 / SYSTEMS</span><h3>Make progress repeatable.</h3><p>Capture decisions, document workflows and build systems that scale.</p></article><article class="principle"><span>03 / SHIP</span><h3>Turn ideas into assets.</h3><p>Prototype quickly, test with real users and release in deliberate stages.</p></article></div>
+    </section>
+
+    <section class="view" id="view-studio">
+      <div class="page-heading"><div class="eyebrow">PRODUCT LAB / CODE WORKBENCH</div><h1>App <em>Studio.</em></h1><p>A focused space for planning, drafting and organizing your next build.</p></div>
+      <div class="studio-layout"><section class="panel editor-panel"><div class="panel-head"><div><div class="eyebrow">SCRATCHPAD</div><h3>Code workbench</h3></div><div class="editor-tools"><select id="code-language" aria-label="Code language"><option>JavaScript</option><option>HTML</option><option>CSS</option><option>Python</option><option>JSON</option></select><button class="small-btn" id="copy-code">COPY</button><button class="small-btn accent" id="save-snippet">SAVE</button></div></div><div class="editor-window"><div class="editor-bar"><span><i></i><i></i><i></i></span><small id="editor-filename">untitled.js</small><small>LOCAL DRAFT</small></div><textarea id="code-editor" spellcheck="false" aria-label="Code editor" autocapitalize="off" autocomplete="off">// Your next idea starts here.
+const mission = "Build something extraordinary";
+
+function launch() {
+  console.log(mission);
+}
+
+launch();</textarea></div><div class="editor-foot"><span>● LOCAL AUTOSAVE</span><span id="char-count">0 CHARACTERS</span></div></section>
+      <aside class="studio-side"><section class="panel"><div class="eyebrow">BUILD CHECKLIST</div><h3>From idea to app</h3><div class="check-list" id="build-checklist"><label><input type="checkbox"> Define the user problem</label><label><input type="checkbox"> Map the core experience</label><label><input type="checkbox"> Build the first prototype</label><label><input type="checkbox"> Test on real devices</label><label><input type="checkbox"> Prepare deployment</label></div></section><section class="panel"><div class="eyebrow">SAVED SNIPPETS</div><h3>Your code shelf</h3><div id="snippet-list" class="snippet-list"><p class="empty-copy">Saved snippets will appear here.</p></div></section></aside></div>
+      <div class="notice"><span>◈</span><p><b>Studio note</b> — This is a local code scratchpad, not a remote build environment. It doesn't execute code or connect to an AI provider. Connect a secure backend before adding production AI keys.</p></div>
+    </section>
+
+    <section class="view" id="view-projects">
+      <div class="page-heading"><div class="eyebrow">PORTFOLIO / WORK IN PROGRESS</div><h1>Project <em>vault.</em></h1><p>Every venture gets a home. Track what you're shaping and what's next.</p></div>
+      <div class="panel"><div class="panel-head"><div><div class="eyebrow">YOUR PORTFOLIO</div><h3>Active ventures</h3></div><button class="primary-btn compact" id="add-project">＋ NEW PROJECT</button></div><div id="project-grid" class="project-grid"></div></div>
+    </section>
+
+    <section class="view" id="view-social">
+      <div class="page-heading"><div class="eyebrow">AUDIENCE / CONTENT / DISTRIBUTION</div><h1>Social <em>command.</em></h1><p>Bring your channels, content pipeline and audience signals into one operating view.</p></div>
+      <div class="social-hero panel"><div><div class="eyebrow">SOCIAL INTELLIGENCE</div><h2>One command point.<br><em>Every channel.</em></h2><p>Plan content, organize campaigns and keep your channel links close. Live analytics and publishing activate when each platform is connected through its approved API.</p></div><div class="social-orbit">◎<span>CHANNEL<br>NETWORK</span></div></div>
+      <div class="section-head lower-head"><div><div class="eyebrow">YOUR CHANNELS</div><h2>Platform connections</h2></div><span class="panel-tag">LINKS / API READY</span></div>
+      <div class="social-grid">
+        <article class="social-card"><b class="social-logo">𝕏</b><h3>X</h3><p>Updates, conversations and brand visibility.</p><a href="https://x.com" target="_blank" rel="noreferrer">OPEN X ↗</a><small>API connection required for publishing and analytics.</small></article>
+        <article class="social-card"><b class="social-logo">◎</b><h3>Instagram</h3><p>Reels, stories and visual brand content.</p><a href="https://www.instagram.com" target="_blank" rel="noreferrer">OPEN INSTAGRAM ↗</a><small>Professional account and Meta permissions may be required.</small></article>
+        <article class="social-card"><b class="social-logo">♪</b><h3>TikTok</h3><p>Short-form video and audience growth.</p><a href="https://www.tiktok.com" target="_blank" rel="noreferrer">OPEN TIKTOK ↗</a><small>Approved developer access required for API features.</small></article>
+        <article class="social-card"><b class="social-logo">▶</b><h3>YouTube</h3><p>Video publishing and channel performance.</p><a href="https://www.youtube.com" target="_blank" rel="noreferrer">OPEN YOUTUBE ↗</a><small>Google OAuth and YouTube API required for live data.</small></article>
+        <article class="social-card"><b class="social-logo">in</b><h3>LinkedIn</h3><p>Professional updates and business presence.</p><a href="https://www.linkedin.com" target="_blank" rel="noreferrer">OPEN LINKEDIN ↗</a><small>LinkedIn app approval required for some publishing scopes.</small></article>
+        <article class="social-card"><b class="social-logo">f</b><h3>Facebook</h3><p>Pages, community and campaign activity.</p><a href="https://www.facebook.com" target="_blank" rel="noreferrer">OPEN FACEBOOK ↗</a><small>Meta app and Page permissions required.</small></article>
+      </div>
+      <div class="dashboard-grid social-bottom"><section class="panel"><div class="panel-head"><div><div class="eyebrow">CONTENT PIPELINE</div><h3>Campaign workbench</h3></div><span class="panel-tag">LOCAL PLANNER</span></div><form id="social-form" class="quick-add"><span>＋</span><input id="social-input" maxlength="100" placeholder="Add a post or campaign idea..."><button type="submit">ADD</button></form><div id="social-list" class="task-list"></div></section><section class="panel"><div class="eyebrow">CONNECTION STATUS</div><h3>Live data readiness</h3><div class="reminder"><span>01</span><div><b>Platform authorization</b><p>Each network needs its own approved OAuth connection.</p></div></div><div class="reminder"><span>02</span><div><b>Secure backend</b><p>Tokens belong on a protected server, never in public GitHub Pages code.</p></div></div><div class="reminder"><span>03</span><div><b>Unified analytics</b><p>Once connected, NOVA can normalize supported metrics into one view.</p></div></div></section></div>
+    </section>
+
+    <section class="view" id="view-launch">
+      <div class="page-heading"><div class="eyebrow">RELEASE ENGINE / DELIVERY</div><h1>Launch <em>pad.</em></h1><p>Prepare the details before your next product goes live.</p></div>
+      <div class="launch-layout"><section class="panel"><div class="panel-head"><div><div class="eyebrow">RELEASE READINESS</div><h3>Deployment checklist</h3></div><span class="score" id="release-score">0%</span></div><div class="progress-track"><i id="release-progress"></i></div><div class="release-list" id="release-list"><label><input type="checkbox"> Product name and domain confirmed</label><label><input type="checkbox"> Core user journeys tested</label><label><input type="checkbox"> Mobile and desktop layouts checked</label><label><input type="checkbox"> Privacy policy and terms reviewed</label><label><input type="checkbox"> Secrets stored outside frontend code</label><label><input type="checkbox"> Analytics and error monitoring planned</label><label><input type="checkbox"> Backup and rollback plan ready</label><label><input type="checkbox"> Final release notes prepared</label></div></section><section class="panel deploy-panel"><div class="eyebrow">DEPLOYMENT PATH</div><h3>GitHub Pages</h3><div class="deploy-step"><b>01</b><div><strong>Push the repository</strong><small>Commit the site files to your GitHub repository.</small></div></div><div class="deploy-step"><b>02</b><div><strong>Enable Pages</strong><small>Settings → Pages → Deploy from branch.</small></div></div><div class="deploy-step"><b>03</b><div><strong>Choose main / root</strong><small>Select the main branch and root folder.</small></div></div><div class="deploy-step"><b>04</b><div><strong>Open your live URL</strong><small>Check the deployment and test on iPhone.</small></div></div><a class="external-link" href="https://docs.github.com/en/pages/quickstart" target="_blank" rel="noreferrer">GITHUB PAGES GUIDE ↗</a></section></div>
+    </section>
+
+    <section class="view" id="view-security">
+      <div class="page-heading"><div class="eyebrow">PROTECTION / HYGIENE / TRUST</div><h1>Security <em>layer.</em></h1><p>Good habits now prevent expensive problems later.</p></div>
+      <div class="security-banner"><div class="security-emblem">⬡</div><div><div class="eyebrow">LOCAL SECURITY BASELINE</div><h2>Build with a safer foundation.</h2><p>Checklist guidance only. This static GitHub Pages app does not provide a firewall, malware scanner or server-side protection.</p></div><div class="security-status"><span>BASELINE</span><b id="security-percent">0%</b></div></div>
+      <div class="security-grid"><section class="panel"><div class="panel-head"><div><div class="eyebrow">YOUR CONTROLS</div><h3>Security checklist</h3></div></div><div class="check-list" id="security-checks"><label><input type="checkbox"> Never commit API keys or passwords</label><label><input type="checkbox"> Use environment secrets on the backend</label><label><input type="checkbox"> Enable two-factor authentication</label><label><input type="checkbox"> Review dependencies before installing</label><label><input type="checkbox"> Keep backups of important projects</label><label><input type="checkbox"> Limit access to production systems</label><label><input type="checkbox"> Use HTTPS for deployed applications</label></div></section><section class="panel"><div class="eyebrow">SECURITY REMINDERS</div><h3>Non-negotiables</h3><div class="reminder"><span>01</span><div><b>Frontend code is public.</b><p>Anything shipped to the browser can be inspected. Never embed private credentials.</p></div></div><div class="reminder"><span>02</span><div><b>Use a server boundary.</b><p>Route AI and sensitive API requests through a backend that protects secrets.</p></div></div><div class="reminder"><span>03</span><div><b>Keep dependencies lean.</b><p>Only add packages you understand and actively maintain.</p></div></div></section></div>
+    </section>
+
+    <section class="view" id="view-toolkit">
+      <div class="page-heading"><div class="eyebrow">UTILITIES / RESOURCES / ACCESSORIES</div><h1>Founder <em>toolbox.</em></h1><p>A compact set of practical utilities for getting work done.</p></div>
+      <div class="tool-grid"><article class="tool-card"><span class="tool-symbol">⌗</span><div class="eyebrow">CALCULATOR</div><h3>Margin calculator</h3><p>Estimate gross margin from cost and selling price.</p><div class="calc-fields"><label>Cost <input id="calc-cost" type="number" min="0" step="0.01" value="100"></label><label>Price <input id="calc-price" type="number" min="0" step="0.01" value="150"></label></div><div class="calc-result"><small>GROSS MARGIN</small><b id="margin-result">33.3%</b></div></article>
+      <article class="tool-card"><span class="tool-symbol">◷</span><div class="eyebrow">FOCUS TIMER</div><h3>Deep work sprint</h3><p>Start a focused 25-minute work block.</p><div class="timer-display" id="timer-display">25:00</div><div class="timer-actions"><button class="small-btn accent" id="timer-start">START</button><button class="small-btn" id="timer-reset">RESET</button></div></article>
+      <article class="tool-card"><span class="tool-symbol">⇩</span><div class="eyebrow">WORKSPACE BACKUP</div><h3>Take your data with you.</h3><p>Export local projects, tasks and settings as a JSON file.</p><button class="primary-btn compact" id="tool-export">EXPORT WORKSPACE</button></article>
+      <article class="tool-card"><span class="tool-symbol">⌘</span><div class="eyebrow">SHORTCUTS</div><h3>Command keys</h3><p>Move faster around your workspace.</p><div class="shortcut"><span>Open command search</span><kbd>⌘ K</kbd></div><div class="shortcut"><span>Export workspace</span><kbd>⌘ E</kbd></div><div class="shortcut"><span>Close overlay</span><kbd>ESC</kbd></div></article></div>
+    </section>
+
+    <section class="view" id="view-settings">
+      <div class="page-heading"><div class="eyebrow">PREFERENCES / WORKSPACE</div><h1>System <em>settings.</em></h1><p>Shape the workspace around the way you work.</p></div>
+      <section class="panel environment-panel"><div class="panel-head"><div><div class="eyebrow">IMMERSIVE ENVIRONMENT</div><h3>Choose your world</h3></div><span class="panel-tag">HIGH-DEFINITION PHOTOGRAPHY</span></div><p class="settings-copy">Choose a real-world scene or a deep-space atmosphere. Backgrounds load from Unsplash and require an internet connection.</p><div class="scene-grid">
+        <button class="scene-card" data-scene="vancouver"><img src="https://images.unsplash.com/photo-1519832979-6fa011b87667?auto=format&fit=crop&w=1000&q=90" alt="Vancouver skyline at dusk"><span>VANCOUVER / CITY</span></button>
+        <button class="scene-card" data-scene="tokyo"><img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1000&q=90" alt="Tokyo city skyline"><span>TOKYO / CITY</span></button>
+        <button class="scene-card" data-scene="banff"><img src="https://images.unsplash.com/photo-1503614472-8c93d56cd5b7?auto=format&fit=crop&w=1000&q=90" alt="Lake Louise and Canadian Rockies"><span>LAKE LOUISE / COUNTRY</span></button>
+        <button class="scene-card" data-scene="dolomites"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=90" alt="Mountain landscape under stars"><span>ALPINE / COUNTRY</span></button>
+        <button class="scene-card" data-scene="earth"><img src="https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?auto=format&fit=crop&w=1000&q=90" alt="Earth from space"><span>EARTH / ORBIT</span></button>
+        <button class="scene-card" data-scene="nebula"><img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=1000&q=90" alt="Colourful nebula in deep space"><span>NEBULA / DEEP SPACE</span></button>
+        <button class="scene-card scene-reset" data-scene="none"><span>✦</span><b>PURE MIDNIGHT</b><small>Minimal dark environment</small></button>
+      </div><div class="haptic-row"><div><b>Haptic interactions</b><small>Subtle tactile feedback on supported devices.</small></div><label class="switch"><input id="haptic-toggle" type="checkbox" checked><span></span></label></div></section>
+      <div class="settings-layout"><section class="panel"><div class="eyebrow">IDENTITY</div><h3>Workspace branding</h3><label class="setting-label">Display name<input id="brand-input" maxlength="24" value="NOVA"></label><button class="primary-btn compact" id="brand-save">SAVE BRAND</button><p class="subtle-note">This changes the in-app name only. Update manifest, icons and metadata separately if you fully rebrand.</p></section><section class="panel"><div class="eyebrow">LOCAL DATA</div><h3>Workspace controls</h3><p class="settings-copy">Your projects, tasks, checklists and snippets are stored in this browser on this device.</p><button class="ghost-btn" id="settings-export">EXPORT BACKUP ↗</button><button class="danger-btn" id="reset-data">RESET LOCAL DATA</button><p class="subtle-note">No account sync or encrypted cloud storage is included in this static build.</p></section></div>
+    </section>
+  </main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<div class="overlay" id="command-overlay" aria-hidden="true"><div class="command-box"><div class="command-top"><span>⌕</span><input id="command-input" placeholder="Search commands and destinations..." autocomplete="off"><kbd>ESC</kbd></div><div class="command-results" id="command-results"></div><div class="command-hint">NOVA COMMAND / SELECT TO NAVIGATE</div></div></div>
+<script src="app.js"></script>
+</body>
+</html>
